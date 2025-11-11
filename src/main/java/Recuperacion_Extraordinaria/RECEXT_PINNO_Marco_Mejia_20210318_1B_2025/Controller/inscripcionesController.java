@@ -26,7 +26,7 @@ public class inscripcionesController {
     @Autowired
     private inscripcionesService service;
 
-    @GetMapping("/getDataInscripciones-paginado")
+    @GetMapping("/getDataInscripcionesPaginado")
     private ResponseEntity<Page<inscripcionesDTO>> getData(
             @RequestParam(defaultValue = "0") int page,
             @RequestParam(defaultValue = "10") int size
